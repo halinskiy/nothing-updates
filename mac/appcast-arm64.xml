@@ -3,13 +3,13 @@
     <channel>
         <title>Nothing</title>
         <item>
-            <title>0.20.1.65</title>
-            <pubDate>Fri, 18 Dec 2026 01:33:34 +0400</pubDate>
-            <sparkle:version>0.20.1.65</sparkle:version>
-            <sparkle:shortVersionString>0.20.1.65</sparkle:shortVersionString>
+            <title>0.20.1.66</title>
+            <pubDate>Fri, 18 Dec 2026 12:57:59 +0400</pubDate>
+            <sparkle:version>0.20.1.66</sparkle:version>
+            <sparkle:shortVersionString>0.20.1.66</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://github.com/halinskiy/nothing-updates/releases/download/v0.1.64/Nothing-0.1.64.zip" length="175584374" type="application/octet-stream" sparkle:edSignature="+1ogQLRCcxC4rawOnons0VQUoRiV4RlX+yShiqbbXmtwC6tbgE4ZVEzObqQrjNMrLLaI6R9m7He4YOKd9WH0CA=="/>
+            <enclosure url="https://github.com/halinskiy/nothing-updates/releases/download/v0.1.65/Nothing-0.1.65.zip" length="175582508" type="application/octet-stream" sparkle:edSignature="xo4z/R7/oqKZmAXHKURJIT7umIDSuVekft6d7O4RG5uO8bqh2xQt7tfG5WYFq6srqIhijUv+e3+yes59hCE3Dw=="/>
         </item>
     </channel>
 </rss>
